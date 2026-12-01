@@ -1,0 +1,19 @@
+{
+  "title": "Fresh River Prawn",
+  "category": "68ec987b94fcf100d5e6b00a",
+  "description": "Caught daily from local rivers and kept on ice for maximum freshness. These river prawns are perfect for grilling, curries, and traditional Bangladeshi dishes.",
+  "cuttingOption": "whole",
+  "weightPerUnit": 0.5,
+  "unit": "kg",
+  "isFresh": true,
+  "price": {
+    "original": 1200,
+    "current": 950
+  },
+  "totalStock": 40,
+  "shipping": {
+    "insideDhaka": "60",
+    "suburbDhaka": "90",
+    "outsideDhaka": "130"
+  }
+}
